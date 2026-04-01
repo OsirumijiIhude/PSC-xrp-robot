@@ -129,7 +129,7 @@ public class Robot extends TimedRobot {
         button8Pressed = button8Now;
         SmartDashboard.putBoolean("Fine Mode", fineMode);
 
-        // --- Block forward movement if too close ---
+        // --- Block forward movement if too close to obstacle ---
         if (distance <= 10 && forward > 0) {
             forward = 0;
         }
